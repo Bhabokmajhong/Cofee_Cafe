@@ -12,7 +12,7 @@ This repository is intended to be served as static files (no backend required fo
 - style.css — global styles and responsive layout
 - server/ — optional Node/Express backend (admin auth with MySQL). You can remove this folder if you only want static frontend.
 
-## Quick frontend-only start
+## Quick frontend-only start.
 
 Open the folder in VS Code and open any `*.html` file in your browser (or use Live Server extension).
 
